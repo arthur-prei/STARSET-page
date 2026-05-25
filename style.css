@@ -1,0 +1,67 @@
+body {
+    font-family: Orbitron, sans-serif;
+    background-color: #06062D;
+}
+header {
+    background-image: linear-gradient(to bottom, #B18FF9 8%, #06062D);
+}
+
+hr {
+    color: #7068cc;
+}
+
+.info p {
+    color: #d9c8ff;
+}
+.info h2 {
+    width: auto;
+}
+
+main, h2 {
+    background-image: linear-gradient(to top left, #3627D2, #B18FF9, #EFA1CF, #FAAAD7, #3627D2);
+    color: transparent;
+    letter-spacing: 1px;
+    background-clip: text;
+}
+
+.card {
+    background-image: linear-gradient(to bottom right, #3627D2 20%, #B18FF9, #EFA1CF);
+}
+
+.card .btn {
+    background-color: #d9c8ff;
+    color: #3627D2;
+}
+
+.card h5 {
+    color: #d9c8ff;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.modal-body {
+    letter-spacing: 1px;
+}
+
+.sobre h1 {
+    letter-spacing: 5px;
+}
+
+.sobre p {
+    color: #d9c8ff;
+    letter-spacing: 3px;
+}
+
+.left h2 {
+    rotate: -90deg;
+    letter-spacing: 4px;
+}
+
+.right h2 {
+    rotate: 90deg;
+    letter-spacing: 4px;
+}
+
+.albuns img {
+    border-radius: 50px;
+}
