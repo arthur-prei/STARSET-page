@@ -17,7 +17,7 @@ hr {
     width: auto;
 }
 
-main, h2 {
+.gradiante {
     background-image: linear-gradient(to top left, #3627D2, #B18FF9, #EFA1CF, #FAAAD7, #3627D2);
     color: transparent;
     letter-spacing: 1px;
